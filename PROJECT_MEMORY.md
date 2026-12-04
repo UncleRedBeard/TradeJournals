@@ -1,6 +1,7 @@
 # Project Memory: TradeJournals Portfolio Direction
 
 Last general refresh: 2026-09-03. Studio and TV Room updates: 2026-11-13.
+Pottery naming and glazing update: 2026-12-04.
 
 TradeJournals is a craftsman-first trade journal, evidence archive, and portfolio
 source. Its purpose is to make physical restoration skill, preservation judgment,
@@ -41,6 +42,22 @@ following direction for future planning; no implementation or new task is starte
 
 Revisit only when Shawn chooses to resume this direction. The present website
 remains unchanged.
+
+## Harvest Moon Pottery — December 4, 2026
+
+Shawn revived **Harvest Moon Pottery**, the name of his first pottery business.
+Use this heading/title for all pottery-related work going forward. The
+authoritative pottery journal retains its existing file path:
+`04_materials_and_alchemy/trade_journals/returning_to_clay_lockerbie_model_k.md`.
+This settles the pottery name previously left open in the deferred website
+direction; it does not establish a new website, domain, or commercial launch.
+
+The journal now records the first House Ash Batch 1's witness-cone-confirmed
+cone 6 result and the December round's two 600 g recipes. Both new batches use
+200 g washed BBQ ash and 200 g G200 Feldspar; Batch 1 adds 200 g reclaimed Cinco
+Rojo, while Batch 2 adds 200 g Cornwall Stone. Eight yunomi are glazed and await
+firing results. Shawn values unexpected ash-glaze colors; the current focus is
+application thickness and surface texture, not correcting beige coloration.
 
 ## Portfolio Pillars And Current Maturity
 

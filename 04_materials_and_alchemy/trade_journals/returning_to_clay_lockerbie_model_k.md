@@ -1,4 +1,7 @@
-# Trade Journal: Returning To Clay On A Lockerbie Model K
+# Harvest Moon Pottery: Returning To Clay On A Lockerbie Model K
+
+As of December 4, 2026, all of my pottery work will be gathered under the name
+**Harvest Moon Pottery**, reviving the name of my first pottery business.
 
 ## The Challenge
 
@@ -467,6 +470,84 @@ two jars may follow groups of cups so that lessons about rim, foot, weight, and
 profile can begin moving into enclosed volume without interrupting the primary
 apprenticeship work.
 
+### 2026-11-12 - House Ash Batch 1: First Fired Result Report
+
+The first House Ash Batch 1 went through a cone 6 firing, with witness cones
+confirming the heatwork. The application was very thick. After firing, it showed
+little or no running, retained much of its thickness, and had an oatmeal-like
+texture. The coating was solid and did not crumble or break. These are my
+reported observations; the exact firing date was not recorded here.
+
+The color was beige. Although I initially described it as bland, correcting the
+color is not the goal: the surprise of the color spectrum is what I enjoy about
+ash glazes. The next work is on application thickness and material preparation,
+while leaving color open to discovery.
+
+The reclaimed clay was coarser than I wanted, so I purchased a mortar and pestle.
+I also wanted more water in the next mixture to make a thinner application.
+Neither the coarse material nor application thickness has been isolated as the
+cause of the fired texture, and solidity alone does not establish full melting
+or food-contact suitability.
+
+### 2026-12-04 - Harvest Moon Pottery: Two House Batches And Eight Yunomi
+
+I am reviving **Harvest Moon Pottery**, the name of my first pottery business.
+All pottery-related work will now carry that heading/title.
+
+This round keeps the equal-parts structure of House Ash Batch 1 and introduces
+House Ash Batch 2, replacing reclaimed clay with Cornwall Stone. These quantities
+are dry weights. Both batches use washed BBQ pit ash and G200 Feldspar.
+
+#### Recipes For This Round
+
+| Ingredient | House Ash Batch 1 | House Ash Batch 2 |
+| --- | ---: | ---: |
+| Washed BBQ pit ash | 200 g | 200 g |
+| Reclaimed Cinco Rojo | 200 g | — |
+| Cornwall Stone | — | 200 g |
+| G200 Feldspar | 200 g | 200 g |
+| **Total dry weight** | **600 g** | **600 g** |
+
+The Cinco Rojo reclaim had dried fully over more than four months. This round's
+identified BBQ ash and Cinco Rojo should remain distinct from the earlier
+record of mixed wood-stove/charcoal ash and unspecified reclaimed clay.
+
+#### Grinding, Straining, And Mixing
+
+For Batch 1, I used the mortar and pestle to grind the BBQ ash and reclaimed
+Cinco Rojo, then mixed all three dry components together. I passed the mixture
+through a kitchen sieve/strainer. Anything that did not pass went back into the
+mortar and pestle until it did. I thinned the mixture with water, aiming for a
+thinner application than the first attempt, and passed it through the kitchen
+strainer again.
+
+Batch 2 followed the same preparation process, substituting Cornwall Stone for
+Cinco Rojo. The kitchen strainer's mesh size and the amount of added water were
+not recorded. Grinding, material identity, and dilution changed together, so
+the next results will not isolate any one preparation variable.
+
+#### Glazing The Eight Yunomi
+
+I glazed eight yunomi from a previous making session. All eight interiors are
+coated in AMACO Shino Oolong Matte.
+
+- Four have the commercial Coffee Ash glaze purchased from Armadillo Clay.
+- Two have House Ash Batch 1.
+- Two have House Ash Batch 2.
+
+All ash glazes were applied at the rims, leaving room below for flow. The exact
+commercial Coffee Ash product label was not reconfirmed for this round; the
+earlier materials list records Spectrum Coffee Bean Ash 1423.
+
+**Status on December 4: glazed, not yet glaze-fired.** I plan to fire them this
+week and report back afterward. No firing result or achieved cone is recorded
+for this round yet. Batch 2's movement remains unknown; the first Batch 1's lack
+of running does not establish how this different recipe will behave.
+
+The follow-up will record firing and witness-cone observations, surface texture,
+retained thickness, movement down the vessels, and the colors that emerge.
+Color variation remains part of the appeal rather than a defect to correct.
+
 ### 2026-12-04 - Bizarre Bazaar at Tiny T Ranch
 
 I’ll have a Harvest Moon Pottery table at the Bizarre Bazaar on Saturday,
@@ -647,6 +728,9 @@ image-level references should use Flickr's public photo IDs and metadata.
 - Cinco Blanco bisque surfaces and any firing variation among shelves
 - Cinco Rojo and Balcones Dark at bone-dry and bisque stages
 - commercial-glaze application and fired results
-- dried `House Ash Batch 1`, glaze mixing, test application, and fired surface
+- photographs of the first fired `House Ash Batch 1` surface and the December
+  glazing round; written observations and recipes are recorded above
+- fired results and photographs for the December round of eight yunomi,
+  including both house batches and the commercial ash comparison
 - baseline comparison and first Cinco Rojo rows from `Apprenticeship Study 01`
 - final pieces that best represent the emerging pottery direction
