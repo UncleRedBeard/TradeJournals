@@ -467,6 +467,14 @@ two jars may follow groups of cups so that lessons about rim, foot, weight, and
 profile can begin moving into enclosed volume without interrupting the primary
 apprenticeship work.
 
+### 2026-12-04 - Bizarre Bazaar at Tiny T Ranch
+
+I’ll have a Harvest Moon Pottery table at the Bizarre Bazaar on Saturday,
+December 12, from 10 am to 4 pm at Tiny T Ranch in Garfield, Texas. The table
+fee was $30, and I expect to spend about $12 on gas for the round trip from
+Smithville. I’ll call it a successful day if my pottery sales cover those two
+costs, so I’ve set my sales goal at **$45**.
+
 ## Visual Evidence
 
 ### Primary Flickr Album
