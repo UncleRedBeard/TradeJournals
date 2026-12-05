@@ -28,6 +28,7 @@ const showAssessmentLink = (isEntry || project.id === "studio-office-restoration
         <nav class="project-page__links" aria-label="Explore this project">
           <a href="#project-photographs">View photographs <span aria-hidden="true">↓</span></a>
           <a href={project.archiveHref}>Read the TradeJournal record <span aria-hidden="true">→</span></a>
+          {project.harvestMoonUrl && <a href={project.harvestMoonUrl}>Visit Harvest Moon Pottery</a>}
         </nav>
       </div>
       <EvidenceDetails project={project} projectPage showAlbumLinks={false} />

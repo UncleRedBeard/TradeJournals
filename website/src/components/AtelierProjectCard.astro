@@ -18,7 +18,10 @@ const focalPoint = image?.focalPoint ? `${image.focalPoint[0]}% ${image.focalPoi
     <div>
       {!workshop && <p class="atelier-eyebrow">Personal residence · Restoration</p>}
       <h3><a href={project.href}>{project.title}</a></h3>
-      <p class="atelier-card__summary">{project.summary}</p>
+      <p class="atelier-card__summary">
+        {project.summary}
+        {project.harvestMoonUrl && <a href={project.harvestMoonUrl}>Visit Harvest Moon Pottery</a>}
+      </p>
     </div>
     <a class="atelier-card__link" href={project.href} aria-label={`Read project: ${project.title}`}>
       Read project <span aria-hidden="true">→</span>
@@ -46,6 +49,7 @@ const focalPoint = image?.focalPoint ? `${image.focalPoint[0]}% ${image.focalPoi
   .atelier-card--workshop .atelier-card__image { aspect-ratio: 16 / 9; background: #2e2822; border-color: #645747; }
   .atelier-card--workshop h3 { font-size: 1.85rem; margin-top: 0; }
   .atelier-card--workshop .atelier-card__summary { color: #b5aba0; font-size: .875rem; }
+  .atelier-card__summary a { color: var(--atelier-brass); display: table; margin-top: .5rem; }
   .atelier-card--workshop .atelier-card__link { border-color: #493d31; color: var(--atelier-brass); }
   @media (max-width: 56rem) {
     .atelier-card, .atelier-card:nth-child(even) { grid-template-columns: minmax(0, 1fr); }

@@ -123,6 +123,10 @@ python3 -m http.server 8126 --bind 127.0.0.1 --directory website/.preview-dist
 Before reusing a port, identify its current process and directory. Do not stop
 another task's server.
 
+To include the Harvest Moon Pottery link while its companion preview is running
+on `http://127.0.0.1:4328/`, build with `WK_PREVIEW_HARVEST_MOON=1 npm run check:website`.
+Release builds omit the local link.
+
 ## Routine Updates
 
 | Change | Edit | Verify |

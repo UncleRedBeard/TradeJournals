@@ -2,6 +2,7 @@ import { spawnSync } from "node:child_process";
 import { readFile, readdir, realpath, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { harvestMoonPreviewUrl } from "../lib/prepare.mjs";
 import { isHttpsUrl } from "../lib/schema.mjs";
 
 const websiteRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -94,6 +95,10 @@ export async function checkOutput({ outputRoot, model }) {
   const documents = await Promise.all(pages.map(async file => ({ path: file, html: await readFile(path.join(root, file), "utf8") })));
   const parsed = parseDocuments(documents);
   const byPage = new Map(parsed.map(document => [document.path, document]));
+  const clay = model.projects.find(project => project.id === "returning-to-clay");
+  const potteryPreviewPages = model.reviewNotice && clay?.harvestMoonUrl === harvestMoonPreviewUrl
+    ? new Set(["index.html", pathForUrl(clay.href), pathForUrl(clay.archiveHref)])
+    : new Set();
   let references = 0;
   for (const document of parsed) {
     const html = documents.find(item => item.path === document.path).html;
@@ -121,7 +126,8 @@ export async function checkOutput({ outputRoot, model }) {
         try { parsedUrl = new URL(value, `https://output.invalid/${document.path.replace(/index\.html$/u, "")}`); }
         catch { throw outputError("UNSAFE_REFERENCE", document.path, `Invalid reference ${value}`); }
         if (parsedUrl.origin !== "https://output.invalid") {
-          if (reference.tag !== "a" || reference.attribute !== "href" || !isHttpsUrl(value)) {
+          const potteryPreview = value === harvestMoonPreviewUrl && potteryPreviewPages.has(document.path);
+          if (reference.tag !== "a" || reference.attribute !== "href" || !(isHttpsUrl(value) || potteryPreview)) {
             throw outputError("UNSAFE_REFERENCE", document.path, `Unexpected external reference ${value}`);
           }
           continue;

@@ -8,6 +8,7 @@ import { contentError, isHttpsUrl, StableId } from "./schema.mjs";
 import { compareReview, digestRecord } from "./review.mjs";
 
 const inspectorPath = fileURLToPath(new URL("../../scripts/inspect_website_sources.py", import.meta.url));
+export const harvestMoonPreviewUrl = "http://127.0.0.1:4328/";
 const sourceKey = ref => `${ref.kind}:${ref.path}${ref.anchor ? `#${ref.anchor}` : ""}`;
 const recordDigest = (kind, record) => ({ key: `${kind}:${record.id}`, sha256: digestRecord(record) });
 const byKey = (a, b) => a.key.localeCompare(b.key, "en");
@@ -161,6 +162,10 @@ export async function prepareSite({ repoRoot, contentRoot, contentBoundaryRoot =
     throw contentError(review.state === "candidate" ? "UNREVIEWED_CONTENT" : "SOURCE_STALE", "pilot", "review", `Release requires current reviewed content; state is ${review.state}`);
   }
   const projects = records.projects.map(project => publicProject(project, mediaById, new Map(facts.map(fact => [fact.key, fact]))));
+  if (mode === "preview" && process.env.WK_PREVIEW_HARVEST_MOON === "1") {
+    const clayProject = projects.find(project => project.id === "returning-to-clay");
+    if (clayProject) clayProject.harvestMoonUrl = harvestMoonPreviewUrl;
+  }
   const destinations = new Set(["/", "/tradejournals/", "/search.json", ...projects.flatMap(project => [project.href, project.archiveHref])]);
   for (const [i, link] of records.site.navigation.entries()) {
     const pathname = new URL(link.href, "https://website.invalid").pathname;

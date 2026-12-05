@@ -27,6 +27,7 @@ const Story = rendered?.Content;
         </div>
         <nav class="journal-page__links" aria-label="Continue exploring">
           <a href={project.href}>View project and photographs <span aria-hidden="true">→</span></a>
+          {project.harvestMoonUrl && <a href={project.harvestMoonUrl}>Visit Harvest Moon Pottery</a>}
           <a href="/tradejournals/">Back to the journals</a>
         </nav>
       </div>

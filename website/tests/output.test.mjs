@@ -3,6 +3,7 @@ import { mkdir, mkdtemp, rm, symlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
+import { harvestMoonPreviewUrl } from "../lib/prepare.mjs";
 import { checkOutput } from "../scripts/check-output.mjs";
 
 async function fixture(t) {
@@ -30,6 +31,25 @@ test("valid static output checks real destinations, fragments, images and previe
   const f = await fixture(t);
   await f.save("index.html", f.page + '<a href="/work/office/?view=all#main">Work</a><img srcset="/media/photo.jpg 1x, /media/photo.jpg 2x">');
   assert.equal((await checkOutput(f)).pages, 4);
+});
+
+test("the pottery preview link needs the selected clay project and a local review page", async t => {
+  const f = await fixture(t);
+  const linked = f.page + `<a href="${harvestMoonPreviewUrl}">Visit Harvest Moon Pottery</a>`;
+  await f.save("index.html", linked);
+  await assert.rejects(checkOutput(f), { code: "UNSAFE_REFERENCE" });
+  f.model.projects.push({
+    id: "returning-to-clay", href: "/work/returning-to-clay/", archiveHref: "/tradejournals/returning-to-clay/",
+    harvestMoonUrl: harvestMoonPreviewUrl, gallery: [], searchImages: [], albums: []
+  });
+  for (const route of ["work", "tradejournals"]) await f.save(`${route}/returning-to-clay/index.html`, linked);
+  assert.equal((await checkOutput(f)).pages, 6);
+  await f.save("work/office/index.html", linked);
+  await assert.rejects(checkOutput(f), { code: "UNSAFE_REFERENCE" });
+  await f.save("work/office/index.html", f.page);
+  f.model.reviewNotice = "";
+  await f.save("index.html", `<a href="${harvestMoonPreviewUrl}">Visit Harvest Moon Pottery</a>`);
+  await assert.rejects(checkOutput(f), { code: "UNSAFE_REFERENCE", file: "index.html" });
 });
 
 for (const [name, mutate, code] of [
