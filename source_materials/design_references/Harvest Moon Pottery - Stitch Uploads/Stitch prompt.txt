@@ -1,0 +1,11 @@
+Design a single homepage for Harvest Moon Pottery, Shawn Kelley’s pottery practice. Make it feel like a visit to a working potter’s studio. Give visitors time to look closely at a piece, learn a little about the hands that made it, and ask about available pottery or consignment. Show one desktop version and one mobile version.
+
+Open with the pale wood-fired bowl as the only photograph in the first screen. Show the whole bowl from rim to foot, with a little of the wheelhead visible. Preserve the glaze color and the reddish line across its surface. Place “Harvest Moon Pottery” and a small caption beside the photograph on desktop and below it on mobile. Use this caption: Wood-fired bowl, Brookhaven apprenticeship, circa 1994–95.
+
+Below the bowl, use the tall wood-fired jar to introduce Shawn. Keep the story short and in his voice: “I threw this jar during my apprenticeship at Brookhaven and fired it in a wood kiln I helped build. These days I divide my time between clay and restoring historic homes through Toil & Timber.” Make Toil & Timber a quiet text link in that sentence.
+
+Use the incised Balcones Dark jar under the heading “From the studio.” Keep the marks around the lower half of the pot visible. Caption it: An unfired jar from my return to the wheel. I cut the pattern into the clay while the form was still taking shape.
+
+Close with one invitation: “Interested in a piece, or in carrying my work in your shop or gallery?” Use “Get in touch” as the button label. Keep the inquiry general so the archival pots retain their place in the story.
+
+Use the three supplied photographs as they are. Let the bowl’s pale surface, warm clay, and charcoal shadows guide the palette. Use a warm serif for headings, plain readable captions, and generous space. Carry a little of Toil & Timber’s restrained typography into the page while giving Harvest Moon its own identity.

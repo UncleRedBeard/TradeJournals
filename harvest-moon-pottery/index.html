@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fef8f3">
+    <meta name="description" content="Wood-fired pottery from Shawn Kelley’s Brookhaven apprenticeship and new work from the Harvest Moon Pottery studio.">
+    <title>Harvest Moon Pottery</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="inquiry.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="opening" aria-labelledby="site-name">
+        <img class="pot-photo bowl" src="assets/photos/01-pale-wood-fired-bowl.jpg" width="768" height="1024" fetchpriority="high" alt="A pale bowl with a forked rust-red line across its lower wall, resting on a gray wheelhead.">
+        <div>
+          <h1 id="site-name">Harvest Moon Pottery</h1>
+          <p class="caption">Wood-fired bowl, Brookhaven apprenticeship, circa <span class="date">1994–95</span>.</p>
+        </div>
+      </section>
+
+      <section class="maker" aria-label="About the potter">
+        <img class="pot-photo tall-jar" src="assets/photos/02-tall-wood-fired-jar.jpg" width="768" height="1024" alt="A tall, round-shouldered ochre jar with smoky bands around its body and a short open neck.">
+        <div class="maker-story">
+          <p>I threw this jar during my apprenticeship at Brookhaven and fired it in a wood kiln I helped build. These days I divide my time between clay and restoring historic homes through <a href="https://toilandtimber.com">Toil &amp; Timber</a>.</p>
+          <p class="caption">Shawn Kelley — potter &amp; restorer</p>
+        </div>
+      </section>
+
+      <section class="studio" aria-labelledby="studio-title">
+        <h2 id="studio-title">From the studio</h2>
+        <figure>
+          <img class="pot-photo incised-jar" src="assets/photos/03-incised-balcones-dark-jar.jpg" width="600" height="800" loading="lazy" alt="An unfired brown Balcones Dark jar with overlapping, grass-like lines incised around the lower half.">
+          <figcaption class="caption">An unfired jar from my return to the wheel. I cut the pattern into the clay while the form was still taking shape.</figcaption>
+        </figure>
+      </section>
+
+      <section class="invitation" aria-label="Pottery inquiries">
+        <p>Interested in a piece, or in carrying my work in your shop or gallery?</p>
+        <button type="button" id="open-inquiry" aria-haspopup="dialog" aria-controls="inquiry">Get in touch</button>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page"><span>Harvest Moon Pottery</span><span>Shawn Kelley</span></div>
+    </footer>
+
+    <dialog id="inquiry" aria-labelledby="inquiry-title" aria-describedby="inquiry-description">
+      <h2 id="inquiry-title">Get in touch</h2>
+      <button type="button" class="close-dialog" aria-label="Close inquiry">×</button>
+      <p id="inquiry-description">Ask about available pottery or carrying work in your shop or gallery.</p>
+      <form method="dialog">
+        <label>Name<input autocomplete="name" placeholder="Your name" required></label>
+        <label>Email<input type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Note<textarea rows="4" placeholder="Tell Shawn what you're looking for or share a little about your shop or gallery." required></textarea></label>
+        <p class="caption" id="delivery-status">Inquiry delivery is off in this local preview.</p>
+        <div class="dialog-actions">
+          <button type="button" class="cancel">Cancel</button>
+          <button type="submit" disabled aria-describedby="delivery-status">Send note</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
