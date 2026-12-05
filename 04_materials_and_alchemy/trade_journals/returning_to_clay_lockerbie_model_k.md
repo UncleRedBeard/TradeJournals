@@ -548,6 +548,10 @@ The follow-up will record firing and witness-cone observations, surface texture,
 retained thickness, movement down the vessels, and the colors that emerge.
 Color variation remains part of the appeal rather than a defect to correct.
 
+For electric-firing comparisons and future variations, the
+[wood ash glaze catalogue](../wood_ash_glaze_catalogue.md) records the Frasca,
+Cushing, and Flashing Wood Ash formulas from Ryan Coppage’s article.
+
 ### 2026-12-04 - Bizarre Bazaar at Tiny T Ranch
 
 I’ll have a Harvest Moon Pottery table at the Bizarre Bazaar on Saturday,
