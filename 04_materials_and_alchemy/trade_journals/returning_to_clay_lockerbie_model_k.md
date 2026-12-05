@@ -553,8 +553,14 @@ Color variation remains part of the appeal rather than a defect to correct.
 I’ll have a Harvest Moon Pottery table at the Bizarre Bazaar on Saturday,
 December 12, from 10 am to 4 pm at Tiny T Ranch in Garfield, Texas. The table
 fee was $30, and I expect to spend about $12 on gas for the round trip from
-Smithville. I’ll call it a successful day if my pottery sales cover those two
-costs, so I’ve set my sales goal at **$45**.
+Smithville.
+
+On December 5, I revised my **sales goal to $75** to cover the table, gas,
+and materials for all 20 vessels. My **estimated break-even is $69.51**.
+That assumes Oolong Matte on ten interiors, two Coffee Bean Ash rim dips on
+five of those ten, and five vessels each dipped in House Ash Batch 1 and
+Batch 2. I budgeted half of each House Ash batch and 8.25% sales tax on
+supplies. Firing, labor, and card fees are outside this estimate.
 
 ## Visual Evidence
 
