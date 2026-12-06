@@ -1,11 +1,20 @@
-# TradeJournals Content Review - Task Register
+# Journals & Archive - Task Register
 
-Hub title: TradeJournals Content Review Parent
+Hub title: Journals & Archive (formerly TradeJournals Content Review Parent)
 Hub thread ID: `01a062b2-cd26-7552-a5f9-3996acac6392`
+Current role: first-generation child of the
+[TradeJournals Command Center](codex://threads/01a24879-31b4-73a2-b0e3-b4ff96519b5c),
+owning craft journals, source photographs, provenance, and editorial review
+across the portfolio. Refer cross-branch decisions and review milestones to
+the Command Center.
+Routing directory: [TradeJournals chat map](../chat-map.md).
+Harvest Moon Pottery remains the studio working chat; House Ash retains its
+focused firing history. Dashboard Launcher is a direct Command Center utility.
 Workspace: existing shared TradeJournals checkout; recheck the branch per task.
-Register owner: this parent hub only.
-Plan: the parent chat's verified list of 11 remaining editorial reviews.
+Register owner: Journals & Archive; historical entries below are preserved.
+Historical starting plan: this chat's verified list of 11 editorial reviews.
 Information boundary: TradeJournals craft and public evidence only.
+Role updated December 5, 2026; publication remains on hold.
 
 ## Review 1 - Task 01 Office Demolition
 

@@ -1,12 +1,22 @@
-# Website Updates — Workflow Register
+# Website Control Center — Workflow Register
 
-Hub title: website updates
-Hub thread ID: `01a0a263-8d09-7ff2-8144-a71eb6ec16f6`
+The [Website Control Center](codex://threads/01a0a263-8d09-7ff2-8144-a71eb6ec16f6)
+reports directly to the [TradeJournals Command Center](codex://threads/01a24879-31b4-73a2-b0e3-b4ff96519b5c).
+It owns Toil & Timber, Harvest Moon Pottery, and future TradeJournals website
+work, including SEO, marketing updates, and website review. Cross-branch
+decisions and review milestones go to the Command Center. Publication is on hold.
+
+[Harvest Moon Pottery Website](codex://threads/01a24765-e1d3-7dd0-8ca4-e9e3004c4a1d)
+is the working chat for the pottery site. Dashboard Launcher reports directly
+to the Command Center. The [TradeJournals chat map](../chat-map.md) lists the full roster.
+
 Workspace: `/Users/shkelley/Documents/PERSONAL/Shawn/Nerds/TradeJournals`
 Branch: `main` — approved Concept B release and content promotions integrated
 Register owner: hub only
 Master plan: [Astro pilot implementation](../superpowers/plans/2026-09-15-worth-keeping-astro-pilot.md)
 Design: [Approved architecture](../superpowers/specs/2026-09-15-worth-keeping-website-design.md)
+
+## Historical checkpoints
 
 Current checkpoint: November 22, 2026. The Entry photo refresh is COMPLETE
 and accepted in this hub: “looks great...reviewed and approved. git er done”.

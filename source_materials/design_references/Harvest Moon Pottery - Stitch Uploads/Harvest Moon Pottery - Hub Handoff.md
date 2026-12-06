@@ -5,12 +5,12 @@ Prepared December 5, 2026, from the website updates chat for
 
 ## Current website checkpoint · December 5, 2026
 
-[Harvest Moon Hub](codex://threads/01a241a3-6506-7ca1-9b90-76bd2fe69e62)
-is the primary control center. The
-[Harvest Moon Pottery Website Hub](codex://threads/01a24765-e1d3-7dd0-8ca4-e9e3004c4a1d)
-owns website implementation and local previews. It reports review milestones,
-decisions and blockers back to the primary hub. Shawn can direct website work
-from either chat.
+[Harvest Moon Pottery Website](codex://threads/01a24765-e1d3-7dd0-8ca4-e9e3004c4a1d)
+handles homepage implementation and local previews. It reports website milestones
+and blockers to [Website Control Center](codex://threads/01a0a263-8d09-7ff2-8144-a71eb6ec16f6).
+That center takes cross-branch decisions to the
+[TradeJournals Command Center](codex://threads/01a24879-31b4-73a2-b0e3-b4ff96519b5c).
+The [chat map](../../../docs/chat-map.md) lists the working chats for both branches.
 
 Shawn approved the [desktop and mobile Stitch designs](https://stitch.google.com/projects/16840356064770318190).
 Shawn reviewed the [local preview](http://127.0.0.1:4327/) and approved the
@@ -20,7 +20,8 @@ demo opened the Toil & Timber homepage in the same tab.
 
 Shawn authorized the Git closeout and asked to hold publication. “Get in touch”
 opens the local dialog. “Send note” stays disabled until Shawn chooses an inquiry
-destination. The review captures are in the primary hub.
+destination. The original review captures are in the
+[Harvest Moon Pottery studio chat](codex://threads/01a241a3-6506-7ca1-9b90-76bd2fe69e62).
 
 ## Original Stitch handoff
 

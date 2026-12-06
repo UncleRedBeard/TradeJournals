@@ -294,7 +294,7 @@ window.tradeJournalEvidence = Object.freeze({
           "label": "Home Reno - Studio",
           "shown": 0,
           "key": "google_photos:af1qippool3ge7t",
-          "count": 296
+          "count": 341
         }
       ],
       "images": [],
