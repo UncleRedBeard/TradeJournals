@@ -566,6 +566,20 @@ five of those ten, and five vessels each dipped in House Ash Batch 1 and
 Batch 2. I budgeted half of each House Ash batch and 8.25% sales tax on
 supplies. Firing, labor, and card fees are outside this estimate.
 
+I’m pricing the Cinco Rojo vessels by form and glaze. The weights below are
+the starting clay weights for each piece.
+
+| Glaze | 300 g yunomi | 450 g low bowl |
+| --- | ---: | ---: |
+| AMACO Shino Oolong Matte alone | $20 | $25 |
+| Oolong Matte with two Coffee Bean Ash rim dips | $25 | $30 |
+| House Ash Batch 1 | $30 | $35 |
+| House Ash Batch 2 | $30 | $35 |
+
+With 15 yunomi, five low bowls, and five vessels in each glaze group,
+**potential sales total $550** if all 20 sell at these prices, before any
+sales tax collected.
+
 ## Visual Evidence
 
 ### Primary Flickr Album
