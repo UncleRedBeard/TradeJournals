@@ -580,6 +580,30 @@ With 15 yunomi, five low bowls, and five vessels in each glaze group,
 **potential sales total $550** if all 20 sell at these prices, before any
 sales tax collected.
 
+### 2026-12-11 - Harvest Moon Pottery: First Fired Glaze Notes
+
+I identified three pieces in the December 11 Google Photos batch. The capture
+times identify the side views in the working set.
+
+- **Short, deep-green cup with a rounded-square opening** — Shino Matcha Gloss.
+  Side view at 2:35:53 p.m.
+- **Unsigned seafoam cup** — Shino Oolong Matte + House Ash Batch 1.
+  Side view at 2:29:13 p.m.
+- **Unsigned cup with a blue-green glaze edge and darker run** — Shino Oolong
+  Matte + House Ash Batch 2. Side view at 2:27:25 p.m.
+
+The six unsigned pieces are two each of the Shino Oolong Matte pairings with
+House Ash Batch 1, House Ash Batch 2, and Coffee Bean Ash.
+
+**House Ash Batch 1.** The updated preparation helped tremendously. The
+thinner application made a clear difference, and the Oolong color shifted
+toward seafoam where I used it with Batch 1.
+
+**House Ash Batch 2.** The glaze edge on this cup is blue-green, with a darker
+run that extends almost to the base. My working theory is that substituting
+Cornwall Stone for reclaimed Cinco Rojo was the main contributor to the greater
+flow. I'll revisit that interpretation in the detailed review.
+
 ## Visual Evidence
 
 ### Primary Flickr Album
@@ -752,9 +776,9 @@ image-level references should use Flickr's public photo IDs and metadata.
 - Cinco Blanco bisque surfaces and any firing variation among shelves
 - Cinco Rojo and Balcones Dark at bone-dry and bisque stages
 - commercial-glaze application and fired results
-- photographs of the first fired `House Ash Batch 1` surface and the December
-  glazing round; written observations and recipes are recorded above
-- fired results and photographs for the December round of eight yunomi,
-  including both house batches and the commercial ash comparison
+- photographs of the first fired `House Ash Batch 1` surface
+- full fired comparison for the December yunomi, including the remaining
+  piece-level glaze identifications, the commercial ash comparison, and the
+  firing and witness-cone record
 - baseline comparison and first Cinco Rojo rows from `Apprenticeship Study 01`
 - final pieces that best represent the emerging pottery direction
