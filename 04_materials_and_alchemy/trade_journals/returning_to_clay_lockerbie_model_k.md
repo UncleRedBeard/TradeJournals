@@ -580,6 +580,11 @@ With 15 yunomi, five low bowls, and five vessels in each glaze group,
 **potential sales total $550** if all 20 sell at these prices, before any
 sales tax collected.
 
+On December 12, I finished the Bazaar with **$195 in total sales**. That put
+me **$120 over my $75 sales goal** and **$125.49 above my estimated break-even**.
+I could sell another **$130 on December 13**. If those sales come through,
+my total would reach **$325**.
+
 ### 2026-12-11 - Harvest Moon Pottery: First Fired Glaze Notes
 
 I identified three pieces in the December 11 Google Photos batch. The capture
