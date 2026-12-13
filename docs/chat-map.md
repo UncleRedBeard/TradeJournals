@@ -23,6 +23,7 @@ Use this directory to route work across TradeJournals. Shawn can continue workin
 [Journals & Archive](codex://threads/01a062b2-cd26-7552-a5f9-3996acac6392) owns craft practice, original records, media evidence, and editorial review. It maintains the [content review task register](content-review-workflow/task-register.md).
 
 - [Harvest Moon Pottery](codex://threads/01a241a3-6506-7ca1-9b90-76bd2fe69e62) is the ongoing studio working chat.
+  - [House Shinos · Oolong and Matcha](codex://threads/01a26ccf-69ad-7bd3-8e34-ef9db1dc997b) develops the two house glazes. The pottery hub maintains its [task register](pottery-workflow/task-register.md).
 - [House Ash Batch 1 — Cone 6 Results](codex://threads/01a15b01-ca77-7890-851c-81dae2a792d7)
 - [Find handleless vessel clay size](codex://threads/01a23ca1-0c06-7cc3-bd9b-111a48d4ea64)
 - [Redesign office storage layout](codex://threads/01a0cf83-ff58-7af3-a5f1-37e2862a60e8)
