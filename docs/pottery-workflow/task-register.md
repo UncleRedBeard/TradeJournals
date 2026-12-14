@@ -32,3 +32,20 @@ coordinates studio assignments within TradeJournals · Journals & Archive.
 - All three recipes await studio testing. The two matte recipes are published
   for cone 6. The report proposes a cone 6 comparison on a suitable body or
   an exploratory cone 5 set on Cinco Rojo.
+
+## Pottery Review 1 · Task 01 · Google Photos album
+
+- [Album review child](codex://threads/01a27565-e114-7c81-b585-84ec205c3cc0)
+  forked from Harvest Moon Pottery in the shared TradeJournals checkout.
+  Shawn requested the handoff on December 14, 2026.
+- Each time Shawn announces a new group, the child confirms the new views
+  and distinct vessels visible in the [Pottery album](../../GOOGLE_PHOTOS_ALBUMS.md#album-pottery-eoqyvku1),
+  then gives a candid critique in that chat.
+- At handoff, the last reviewed group was nine views of two initialed Oolong Matte yunomi,
+  seven of the taller altered-mouth cup and two of the shorter three-stalk cup.
+  The [December 11 journal entry](../../04_materials_and_alchemy/trade_journals/returning_to_clay_lockerbie_model_k.md#2026-12-11---harvest-moon-pottery-first-fired-glaze-notes)
+  records the identified glaze pairings for the earlier pieces.
+- Handoff `pottery-review-01` received. The child confirmed the two-vessel
+  checkpoint and began the next review when Shawn announced another upload there.
+  The hub ran at Ultra and the child at the requested Extra High effort
+  in turn `01a27566-6fd3-7f92-b6ad-255ba90f39f3`.
