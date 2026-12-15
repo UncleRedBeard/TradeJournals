@@ -609,6 +609,37 @@ run that extends almost to the base. My working theory is that substituting
 Cornwall Stone for reclaimed Cinco Rojo was the main contributor to the greater
 flow. I'll revisit that interpretation in the detailed review.
 
+### 2026-12-15 - Harvest Moon Pottery fired yunomi review
+
+The December 11 photos in the [Google Photos Pottery album](../../GOOGLE_PHOTOS_ALBUMS.md#album-pottery-eoqyvku1)
+show six initialed, carved yunomi in the sequence below. The capture times
+are p.m. The first two views of the three-stalk cup came in one upload and
+its signed underside and interior came in the next.
+
+| December 11 capture times | Cup | What the views show |
+| --- | --- | --- |
+| 2:32:23–2:32:44 | Taller, pale yunomi | The altered mouth gives the cup a different profile as it turns. Several fine cuts are hard to follow through the glaze. |
+| 2:33:05–2:33:15 | Shorter, pale three-stalk yunomi | A long leaf crosses the others and the stalks can be followed to their tips. Below them, the lower wall makes a ledge before the foot flares out. |
+| 2:33:50–2:34:08 | Yellow-green yunomi with blue-tipped runs | A narrow run meets an upright stalk. The broader run covers the middle stem down to the crossed leaves. The rim overlay is still unidentified. |
+| 2:34:30–2:34:44 | Low-footed grass-carved yunomi | Two clumps read clearly against pale green on one face. On the other, a broad run ends where the leaves cross. |
+| 2:35:12–2:35:33 | Taller, dark-green yunomi with a soft-square mouth | The interior throwing rings show the transition from a round floor to four flattened sides. A long carved leaf carries the eye around a corner. |
+| 2:35:46–2:36:02 | Short, broad Matcha Gloss yunomi | The dark lip outlines four soft corners around a round throwing spiral. In the 2:35:46 view, open space between two leaf arcs keeps both strokes legible. |
+
+I used **Oolong Matte as the base on the initialed cups**. I confirmed
+**Coffee Bean Ash from Armadillo Clay** on the rims of both the pale green
+2:34:30 cup and the dark green 2:35:12 cup. They give me two fired references
+for how differently that pairing can look. The photos alone don't settle why.
+My Matcha Gloss identification in the December 11 entry belongs to the
+**2:35:53** side view of the short, broad cup.
+
+The review picked the short Matcha cup as the form to throw again and the
+pale three-stalk cup as the clearest drawing to work from. The proposed
+exercise is a pair with the same squat body, soft-square mouth, foot and
+glaze. Leave one plain. Carve one cluster on the other and carry a long leaf
+around a corner. Turn the two side by side to see whether the leaf draws
+the eye around the cup. Glaze thickness obscuring the finer seed heads
+remains a working explanation.
+
 ## Visual Evidence
 
 ### Primary Flickr Album
