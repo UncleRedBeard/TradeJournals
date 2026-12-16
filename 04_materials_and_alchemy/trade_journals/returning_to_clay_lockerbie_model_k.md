@@ -640,6 +640,42 @@ around a corner. Turn the two side by side to see whether the leaf draws
 the eye around the cup. Glaze thickness obscuring the finer seed heads
 remains a working explanation.
 
+### 2026-12-16 - Ranking the six fired yunomi
+
+The [December 15 review](#2026-12-15---harvest-moon-pottery-fired-yunomi-review)
+lists the cups in camera order. This comparison ranks them from strongest to
+weakest as finished forms, giving the silhouette, rim, interior and foot the
+most weight. The photos leave two questions for a hands-on comparison. How
+does each cup balance in the hand, and how does the rim feel at the lip?
+
+| Rank | Yunomi and first view (December 11, p.m.) | What works | What holds it back |
+| ---: | --- | --- | --- |
+| 1 | Short, squared Matcha Gloss (2:35:46) | The broad body, slight inward turn at the lip and quick turn into the foot give this cup the most distinctive silhouette. Four soft corners frame the round throwing spiral. | The leaves crowd the glaze line and several seed heads fade away. |
+| 2 | Taller, dark green with Coffee Bean Ash (2:35:12) | The best interior. The throwing rings gradually straighten along the four walls as they rise from the round floor. | Outside, the glaze runs and carved leaves tangle. The long taper into the foot costs it some of the compactness of the Matcha cup. |
+| 3 | Low-footed grasses with Coffee Bean Ash (2:34:30) | The low, tucked foot gives the body room to swell. On one face the grasses stand clear against pale green and gold, the best meeting of ash and carving in the group. | Turn the cup and a broad run obscures the leaves just where they cross. |
+| 4 | Shorter, pale three-stalk Oolong (2:33:05) | The clearest drawing. Staggered seed heads, a long crossing leaf and the open spaces between stalks give the grasses a natural rhythm. | The ledge below the leaves stops the profile, then the flared foot stops it again. |
+| 5 | Taller, pale Oolong with an altered rim (2:32:23) | The more interesting mouth of the pale pair. Its outline changes as the cup turns. | The incised bands below the rim, crowded grasses and prominent pedestal divide the cup into separate tiers. |
+| 6 | Yellow-green with blue-tipped runs (2:33:50) | The most arresting glaze movement. One narrow run follows a stalk. | The broadest run buries the central stem. The heavy rim, runs, carving and stepped base all compete for attention. |
+
+#### What to carry forward
+
+The strongest direction for Harvest Moon Pottery is the squat, softly squared
+yunomi. The Matcha cup has a recognizable silhouette even from across the
+table. The taller green cup shows how much there is to discover inside that
+shape as the round floor opens into four walls.
+
+For a proposed dozen, start with the plain and carved pair from the December 15
+review. Keep the proportions of **#1**, follow the throwing rings up the walls
+as in **#2**, and use the spacing of the three stalks on **#4**. Let one long
+leaf turn a corner and leave the next face mostly open. Turn the pair side by
+side. Does the leaf invite another turn, and does the plain cup hold up on its
+own?
+
+Keep **#3** by the wheel as a reference for the turn into the foot and how
+much of the grasses to leave visible. Study **#5** from above as it turns.
+Save the blue-tipped movement of **#6** for a simpler, uncarved form. The
+rim glaze on that cup still needs identification.
+
 ## Visual Evidence
 
 ### Primary Flickr Album
