@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#fef8f3">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:site_name" content="Harvest Moon Pottery">
     <meta name="description" content="Wood-fired pottery from Shawn Kelley’s Brookhaven apprenticeship and new work from the Harvest Moon Pottery studio.">
     <title>Harvest Moon Pottery</title>
     <link rel="stylesheet" href="styles.css">
@@ -44,15 +46,15 @@
       <div class="page"><span>Harvest Moon Pottery</span><span>Shawn Kelley</span></div>
     </footer>
 
-    <dialog id="inquiry" aria-labelledby="inquiry-title" aria-describedby="inquiry-description">
+    <dialog id="inquiry" aria-labelledby="inquiry-title" aria-describedby="inquiry-description delivery-status">
       <h2 id="inquiry-title">Get in touch</h2>
       <button type="button" class="close-dialog" aria-label="Close inquiry">×</button>
       <p id="inquiry-description">Ask about available pottery or carrying work in your shop or gallery.</p>
       <form method="dialog">
-        <label>Name<input autocomplete="name" placeholder="Your name" required></label>
-        <label>Email<input type="email" autocomplete="email" placeholder="you@example.com" required></label>
-        <label>Note<textarea rows="4" placeholder="Tell Shawn what you're looking for or share a little about your shop or gallery." required></textarea></label>
         <p class="caption" id="delivery-status">Inquiry delivery is off in this local preview.</p>
+        <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Note<textarea name="note" rows="4" placeholder="Tell Shawn what you're looking for or share a little about your shop or gallery." required></textarea></label>
         <div class="dialog-actions">
           <button type="button" class="cancel">Cancel</button>
           <button type="submit" disabled aria-describedby="delivery-status">Send note</button>

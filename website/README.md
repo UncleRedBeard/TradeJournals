@@ -238,6 +238,9 @@ These are local readiness records. The accepted release is integrated into
 - [x] The release output passes its checks and desktop/390-pixel review.
 - [x] Only the contents of `website/dist/` form the provider-neutral release
       package; hosting selection and upload remain separate.
+- [ ] When the pottery URL is approved, link *Returning to Clay* to the public
+      Harvest Moon homepage and verify both directions using the
+      [Harvest Moon Pottery pre-launch checklist](<../source_materials/design_references/Harvest Moon Pottery - Stitch Uploads/Harvest Moon Pottery - Hub Handoff.md#pre-launch-checklist>).
 
 ## Browser Editing
 
